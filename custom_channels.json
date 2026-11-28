@@ -1267,10 +1267,143 @@
     "category": "BEIN SPORTS AR",
     "origin_country": "",
     "origin": "",
-    "logo": "http://dsvecwakcrtjz.ngslbs.com/channel_original_image/Sport/bein_sports_espanol.jpg",
+    "logo": "https://i.ibb.co/4ZBfsNSd/1795871498427.png",
     "sources": [
       {
-        "label": "Serveur 1 [480p SD] (508ms)",
+        "label": "Serveur 1 [480p SD] (229ms)",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 2 [1080p FHD] (254ms)",
+        "url": "https://wideiptv.mandoosports.workers.dev/liveflash1fhd.m3u8",
+        "quality": "1080p FHD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "flash Player",
+          "Referer": "flash tv1"
+        },
+        "user_agent": "flash Player",
+        "referer": "flash tv1",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 3 [720p HD] (274ms)",
+        "url": "https://wideiptv.mandoosports.workers.dev/liveflash1hd.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "flash Player",
+          "Referer": "flash tv1"
+        },
+        "user_agent": "flash Player",
+        "referer": "flash tv1",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 4 [720p HD] (324ms)",
+        "url": "http://js.newjavalibrary.world:8080/assets/res2/java2/1316.css",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 5 [480p SD] (332ms)",
+        "url": "http://js.newjavalibrary.world:8080/assets/res2/java2/1529.css",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 6 [1080p FHD] (333ms)",
+        "url": "http://js.newjavalibrary.world:8080/assets/res2/java2/1319.css",
+        "quality": "1080p FHD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 7 [HD] (337ms)",
+        "url": "http://js.newjavalibrary.world:8080/assets/res2/java2/1427.css",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 8 [HD] (339ms)",
+        "url": "http://js.newjavalibrary.world:8080/assets/res2/java2/1313.css",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 9 [720p HD] (415ms)",
+        "url": "http://1748036.765419437.growthtry.com/8zpo3GsVY7/beneficial2concern/652310?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 10 [480p SD] (445ms)",
+        "url": "https://wideiptv.mandoosports.workers.dev/liveflash1sd.m3u8",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "flash Player",
+          "Referer": "flash tv1"
+        },
+        "user_agent": "flash Player",
+        "referer": "flash tv1",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 11 [480p SD] (476ms)",
         "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd#.m3u8",
         "quality": "4K",
         "latency": 45,
@@ -1281,10 +1414,283 @@
         "referer": "",
         "cookie": "",
         "origin": ""
+      },
+      {
+        "label": "Serveur 12 [720p HD] (558ms)",
+        "url": "https://ss.oz-tv.store/bein_sport_1/index.m3u8?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795842408-1795864008==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 13 [720p HD] (598ms)",
+        "url": "https://ss.oz-tv.store/bein_sport_1/index.m3u8?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795462371-1795483971==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 14 [720p HD] (603ms)",
+        "url": "https://ss.oz-tv.store/bein_sport_1/index.m3u8?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795494513-1795516113==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 15 [HD] (667ms)",
+        "url": "https://website.ahmidiraq100.store/ch116/244p.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "OSCARTV2021"
+        },
+        "user_agent": "OSCARTV2021",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 16 [720p HD] (756ms)",
+        "url": "https://lb.oz-tv.store/channel/beIN_Sport_1?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795842408-1795864008==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 17 [480p SD] (819ms)",
+        "url": "http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:fd:56:0d&stream=798828&extension=ts",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 18 [480p SD] (835ms)",
+        "url": "https://alokamoflash.mandoosports.workers.dev/29.ts",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 19 [HD] (847ms)",
+        "url": "https://sinbod.ai.studio/api/yacine/stream/b1/master.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 20 [720p HD] (994ms)",
+        "url": "https://lb.oz-tv.store/channel/beIN_Sport_1?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795462371-1795483971==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 21 [720p HD] (1003ms)",
+        "url": "https://lb.oz-tv.store/channel/beIN_Sport_1?token=NUlTQkFwSjB5cW9xdDBlYllJNERrYXNjZXRDdk5RMjJGODFGWk0yV2xKUzVDYVdRT0YxbmttOGhLTGZHOFRjZUFoTGRuSWdBSHc5S3hJYWhGdlBSZWRVVGFTWURCeFJsR3d0R0VmWnh5T1JiT2NGV3phb2tRbkQzdWliYTJtclM=-105.235.129.126-1795494513-1795516113==#.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 22 [480p SD] (1031ms)",
+        "url": "http://strongsat.site:80/play/live.php?mac=00:1A:79:3B:AC:58&stream=1156613&extension=ts",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 23 [1080p FHD] (1221ms)",
+        "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13608&extension=ts",
+        "quality": "1080p FHD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 24 [720p HD] (1315ms)",
+        "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=78378&extension=ts",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 25 [HD] (1466ms)",
+        "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 26 [480p SD] (1511ms)",
+        "url": "http://foxbleu.pro:80/play/live.php?mac=00:1A:79:77:33:8C&stream=13614&extension=ts",
+        "quality": "4K",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 27 [1080p FHD] (1937ms)",
+        "url": "https://alokamoflash.mandoosports.workers.dev/10.ts",
+        "quality": "1080p FHD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 28 [HD] (2529ms)",
+        "url": "https://my-worker.tahardsp2404.workers.dev/live/78378.ts?token=F3WAEa",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 29 [720p HD] (4568ms)",
+        "url": "https://alokamoflash.mandoosports.workers.dev/22.ts",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 30 [HD] (5420ms)",
+        "url": "https://my-worker.tahardsp2404.workers.dev/live/13682.ts?token=F3WAEa",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 31 [HD] (5457ms)",
+        "url": "https://my-worker.tahardsp2404.workers.dev/live/13614.ts?token=F3WAEa",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
+      },
+      {
+        "label": "Serveur 32 [720p HD] (2498ms)",
+        "url": "http://31.43.191.125:8080/live/restream/restream/841.m3u8",
+        "quality": "720p HD",
+        "latency": 45,
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36"
+        },
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+        "referer": "",
+        "cookie": "",
+        "origin": ""
       }
     ],
     "category_logo": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sports_icon.png",
     "is_custom": true,
-    "_uid": "uid_1795606951365_0"
+    "_uid": "uid_1795881209430_2"
   }
 ]
